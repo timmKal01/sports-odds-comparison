@@ -1,4 +1,4 @@
-# Sports Odds Comparison: Best Price & Arbitrage
+# Sports Betting Odds: Pinnacle & Bovada + Arbitrage
 
 Compare pre-game betting odds across **Pinnacle** and **Bovada** in one run. For every upcoming game you get each book's moneyline, spread and total, the best available price per outcome, no-vig fair odds, and an arbitrage flag. Monitor mode tracks line movement between runs.
 
