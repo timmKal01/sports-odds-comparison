@@ -6,8 +6,17 @@ import { fetchBovada } from './books/bovada.js';
 import { matchEvents } from './match.js';
 import { lineRows, summaryRows } from './normalize.js';
 import { diffAgainstLastRun } from './monitor.js';
+import { parseDay } from './dates.js';
 
 await Actor.init();
+
+/** Ends the run with one free error row that says what went wrong, instead of a failed run. Nothing is charged. */
+async function finishWithError(error, extra = {}) {
+    log.warning(error);
+    await Actor.pushData({ rowType: 'error', error, ...extra, scrapedAt: new Date().toISOString() });
+    await Actor.setStatusMessage(`${error} Not charged.`, { isStatusMessageTerminal: true });
+    await Actor.exit();
+}
 
 const input = (await Actor.getInput()) ?? {};
 const {
@@ -36,9 +45,13 @@ const leagues = (leaguesInput?.length ? leaguesInput : ['nfl', 'nba', 'epl']).fi
 });
 const books = new Set((booksInput?.length ? booksInput : ['pinnacle', 'bovada']).map((b) => b.toLowerCase()));
 const markets = new Set((marketsInput?.length ? marketsInput : ['moneyline', 'spread', 'total']).map((m) => m.toLowerCase()));
-const fromMs = dateFrom ? Date.parse(`${dateFrom}T00:00:00Z`) : -Infinity;
-const toMs = dateTo ? Date.parse(`${dateTo}T23:59:59Z`) : Infinity;
-if (Number.isNaN(fromMs) || Number.isNaN(toMs)) throw new Error('dateFrom and dateTo must be YYYY-MM-DD.');
+const fromDay = parseDay(dateFrom);
+const toDay = parseDay(dateTo);
+if (fromDay === undefined || toDay === undefined) {
+    await finishWithError(`dateFrom and dateTo must be dates like 2026-12-31 (got ${JSON.stringify({ dateFrom, dateTo })}).`, { dateFrom, dateTo });
+}
+const fromMs = fromDay ? Date.parse(`${fromDay}T00:00:00Z`) : -Infinity;
+const toMs = toDay ? Date.parse(`${toDay}T23:59:59Z`) : Infinity;
 
 // Troubleshooting: keep the books' raw responses in this run's key-value store.
 const saveRaw = saveRawResponses ? (key, value) => Actor.setValue(key, value) : null;
@@ -54,7 +67,15 @@ for (const key of leagues) {
     }
 }
 
-const results = await Promise.allSettled(jobs.map((j) => j.run()));
+let results = await Promise.allSettled(jobs.map((j) => j.run()));
+// If every request failed and at least one failure was a timeout or rate limit (not a refusal), wait and try those
+// once more: a single hiccup shouldn't cost the whole run. Refusals are never retried.
+const RETRY_WAIT_MS = 20_000;
+if (jobs.length && results.every((r) => r.status === 'rejected') && results.some((r) => !(r.reason instanceof BlockedError))) {
+    log.warning(`Every book request failed; waiting ${RETRY_WAIT_MS / 1000} s and trying the ones that weren't refused once more.`);
+    await new Promise((r) => setTimeout(r, RETRY_WAIT_MS));
+    results = await Promise.allSettled(jobs.map((j, i) => (results[i].reason instanceof BlockedError ? Promise.reject(results[i].reason) : j.run())));
+}
 const events = [];
 const problems = [];
 results.forEach((r, i) => {
@@ -69,7 +90,10 @@ results.forEach((r, i) => {
     }
 });
 if (jobs.length && problems.length === jobs.length) {
-    throw new Error(`No book returned data (${problems.map((p) => `${p.book}/${p.league}: ${p.error}`).join('; ')}).`);
+    await finishWithError(
+        `No book returned data this time (${problems.map((p) => `${p.book}/${p.league}: ${p.error}`).join('; ')}). Try again in a few minutes.`,
+        { problems },
+    );
 }
 
 const inWindow = events.filter((e) => {

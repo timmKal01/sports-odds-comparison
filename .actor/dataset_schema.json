@@ -19,7 +19,8 @@
                     "priceDecimal",
                     "impliedProb",
                     "isArbitrage",
-                    "arbMarginPct"
+                    "arbMarginPct",
+                    "error"
                 ]
             },
             "display": {
@@ -80,6 +81,10 @@
                     "arbMarginPct": {
                         "label": "Arb margin pct",
                         "format": "number"
+                    },
+                    "error": {
+                        "label": "Error",
+                        "format": "text"
                     }
                 }
             }
