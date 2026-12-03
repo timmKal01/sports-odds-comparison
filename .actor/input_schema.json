@@ -7,7 +7,7 @@
             "title": "Leagues",
             "type": "array",
             "editor": "select",
-            "description": "Which leagues to compare. La Liga, Bundesliga, MLS, Champions League and UFC currently come from Pinnacle only.",
+            "description": "Which leagues to compare. La Liga, Bundesliga, MLS, the Champions League and UFC come from Pinnacle and FanDuel (Bovada doesn't list them here). FanDuel's soccer and UFC odds are moneyline only.",
             "items": {
                 "type": "string",
                 "enum": [
@@ -58,20 +58,23 @@
             "title": "Sportsbooks",
             "type": "array",
             "editor": "select",
-            "description": "Which books to compare. Best prices and arbitrage need at least two.",
+            "description": "Which books to compare. Best prices and arbitrage need at least two. FanDuel shows New Jersey odds.",
             "items": {
                 "type": "string",
                 "enum": [
                     "pinnacle",
+                    "fanduel",
                     "bovada"
                 ],
                 "enumTitles": [
                     "Pinnacle",
+                    "FanDuel",
                     "Bovada"
                 ]
             },
             "default": [
                 "pinnacle",
+                "fanduel",
                 "bovada"
             ]
         },

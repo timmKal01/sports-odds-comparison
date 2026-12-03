@@ -1,0 +1,551 @@
+{
+ "attachments": {
+  "competitions": {
+   "10547864": {
+    "name": "NBA",
+    "competitionId": 10547864,
+    "eventTypeId": 7522,
+    "eventId": 28049020
+   },
+   "12687908": {
+    "name": "eBasketball H2H GG League 4x5 Mins",
+    "competitionId": 12687908,
+    "eventTypeId": 7522,
+    "eventId": 33586006
+   }
+  },
+  "events": {
+   "36372155": {
+    "eventId": 36372155,
+    "name": "Boston Celtics @ Detroit Pistons",
+    "eventTypeId": 7522,
+    "competitionId": 10547864,
+    "countryCode": "GB",
+    "openDate": "2026-12-06T00:40:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": true
+   },
+   "36392608": {
+    "eventId": 36392608,
+    "name": "Dallas Mavericks (HOLLOW) @ Charlotte Hornets (BULLSEYE)",
+    "eventTypeId": 7522,
+    "competitionId": 12687908,
+    "countryCode": "GB",
+    "openDate": "2026-12-03T05:35:00.000Z",
+    "videoAvailable": true,
+    "statsAvailable": false
+   }
+  },
+  "markets": {
+   "734.199954882": {
+    "marketId": "734.199954882",
+    "eventTypeId": 7522,
+    "competitionId": 10547864,
+    "eventId": 36372155,
+    "exchangeMarketId": "1.266174113",
+    "marketName": "Spread",
+    "marketTime": "2026-12-06T00:40:00.000Z",
+    "marketType": "MATCH_HANDICAP_(2-WAY)",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": -8950,
+    "bettingType": "MOVING_HANDICAP",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 60427,
+      "handicap": -2.5,
+      "runnerName": "Boston Celtics",
+      "sortPriority": 1,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/nba/boston_celtics.png",
+      "nameAbbr": "BOS Celtics",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -108,
+        "americanOddsInt": -108
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.925925925925926
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 108
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 237474,
+      "handicap": 2.5,
+      "runnerName": "Detroit Pistons",
+      "sortPriority": 2,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/nba/detroit_pistons.png",
+      "nameAbbr": "DET Pistons",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -112,
+        "americanOddsInt": -112
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.892857142857143
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 112
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.199954881": {
+    "marketId": "734.199954881",
+    "eventTypeId": 7522,
+    "competitionId": 10547864,
+    "eventId": 36372155,
+    "exchangeMarketId": "1.266174257",
+    "marketName": "Moneyline",
+    "marketTime": "2026-12-06T00:40:00.000Z",
+    "marketType": "MONEY_LINE",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": -9000,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 60427,
+      "handicap": 0,
+      "runnerName": "Boston Celtics",
+      "sortPriority": 1,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/nba/boston_celtics.png",
+      "nameAbbr": "BOS Celtics",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -146,
+        "americanOddsInt": -146
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.684931506849315
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 146
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 237474,
+      "handicap": 0,
+      "runnerName": "Detroit Pistons",
+      "sortPriority": 2,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/nba/detroit_pistons.png",
+      "nameAbbr": "DET Pistons",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 124,
+        "americanOddsInt": 124
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.24
+        },
+        "fractionalOdds": {
+         "numerator": 124,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.199962990": {
+    "marketId": "734.199962990",
+    "eventTypeId": 7522,
+    "competitionId": 10547864,
+    "eventId": 36372155,
+    "exchangeMarketId": "1.266174258",
+    "marketName": "Total Points",
+    "marketTime": "2026-12-06T00:40:00.000Z",
+    "marketType": "TOTAL_POINTS_(OVER/UNDER)",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": -8950,
+    "bettingType": "MOVING_HANDICAP",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 7017823,
+      "handicap": 207.5,
+      "runnerName": "Over",
+      "sortPriority": 1,
+      "result": {
+       "type": "OVER"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -110,
+        "americanOddsInt": -110
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.909090909090909
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 110
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 7017824,
+      "handicap": 207.5,
+      "runnerName": "Under",
+      "sortPriority": 2,
+      "result": {
+       "type": "UNDER"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -110,
+        "americanOddsInt": -110
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.909090909090909
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 110
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.200843029": {
+    "marketId": "734.200843029",
+    "eventTypeId": 7522,
+    "competitionId": 12687908,
+    "eventId": 36392608,
+    "marketName": "Total Points",
+    "marketTime": "2026-12-03T05:35:08.000Z",
+    "marketType": "TOTAL_POINTS_(OVER/UNDER)",
+    "bspMarket": false,
+    "sgmMarket": false,
+    "inPlay": true,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 15103,
+    "bettingType": "MOVING_HANDICAP",
+    "marketStatus": "SUSPENDED",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 7017823,
+      "handicap": 117.5,
+      "runnerName": "Over",
+      "sortPriority": 1,
+      "result": {
+       "type": "OVER"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -125,
+        "americanOddsInt": -125
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.8
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 125
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 7017824,
+      "handicap": 117.5,
+      "runnerName": "Under",
+      "sortPriority": 2,
+      "result": {
+       "type": "UNDER"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -115,
+        "americanOddsInt": -115
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.869565217391304
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 115
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.200843027": {
+    "marketId": "734.200843027",
+    "eventTypeId": 7522,
+    "competitionId": 12687908,
+    "eventId": 36392608,
+    "marketName": "Spread",
+    "marketTime": "2026-12-03T05:35:08.000Z",
+    "marketType": "MATCH_HANDICAP_(2-WAY)",
+    "bspMarket": false,
+    "sgmMarket": false,
+    "inPlay": true,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 15104,
+    "bettingType": "MOVING_HANDICAP",
+    "marketStatus": "SUSPENDED",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 72938144,
+      "handicap": -4.5,
+      "runnerName": "Dallas Mavericks (HOLLOW)",
+      "sortPriority": 1,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -105,
+        "americanOddsInt": -105
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.952380952380952
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 105
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 83472372,
+      "handicap": 4.5,
+      "runnerName": "Charlotte Hornets (BULLSEYE)",
+      "sortPriority": 2,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -135,
+        "americanOddsInt": -135
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.740740740740741
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 135
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.200843030": {
+    "marketId": "734.200843030",
+    "eventTypeId": 7522,
+    "competitionId": 12687908,
+    "eventId": 36392608,
+    "marketName": "Moneyline",
+    "marketTime": "2026-12-03T05:35:08.000Z",
+    "marketType": "MONEY_LINE",
+    "bspMarket": false,
+    "sgmMarket": false,
+    "inPlay": true,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 0,
+    "numberOfWinners": 1,
+    "sortPriority": 15100,
+    "bettingType": "ODDS",
+    "marketStatus": "SUSPENDED",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 72938144,
+      "handicap": 0,
+      "runnerName": "Dallas Mavericks (HOLLOW)",
+      "sortPriority": 1,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "SUSPENDED",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -1650,
+        "americanOddsInt": -1650
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.060606060606061
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 1650
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 83472372,
+      "handicap": 0,
+      "runnerName": "Charlotte Hornets (BULLSEYE)",
+      "sortPriority": 2,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "SUSPENDED",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 600,
+        "americanOddsInt": 600
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 7
+        },
+        "fractionalOdds": {
+         "numerator": 600,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   }
+  }
+ }
+}

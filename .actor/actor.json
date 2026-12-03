@@ -1,8 +1,8 @@
 {
     "actorSpecification": 1,
     "name": "sports-odds-comparison",
-    "title": "Sports Betting Odds: Pinnacle & Bovada + Arbitrage",
-    "description": "Compare pre-game moneyline, spread and total odds across Pinnacle and Bovada for NFL, NBA, MLB, NHL, college and soccer. Best price per outcome, no-vig fair odds, arbitrage detection, and a line-movement monitor. Plain HTTP, no login, no proxies.",
+    "title": "Sports Betting Odds: Pinnacle, FanDuel & Bovada + Arbitrage",
+    "description": "Compare pre-game moneyline, spread and total odds across Pinnacle, FanDuel and Bovada for NFL, NBA, MLB, NHL, college, soccer and UFC. Best price per outcome, no-vig fair odds, arbitrage detection and a line-movement monitor. No login.",
     "version": "0.1",
     "meta": {
         "templateId": "custom-no-proxy"

@@ -1,0 +1,270 @@
+{
+ "attachments": {
+  "competitions": {
+   "81": {
+    "name": "Italian Serie A",
+    "competitionId": 81,
+    "eventTypeId": 1,
+    "eventId": 241361
+   },
+   "10932509": {
+    "name": "English Premier League",
+    "competitionId": 10932509,
+    "eventTypeId": 1,
+    "eventId": 2022802
+   }
+  },
+  "events": {
+   "36348361": {
+    "eventId": 36348361,
+    "name": "Tottenham v Fulham",
+    "eventTypeId": 1,
+    "competitionId": 10932509,
+    "countryCode": "GB",
+    "openDate": "2026-12-03T20:00:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36352761": {
+    "eventId": 36352761,
+    "name": "AC Milan v Parma",
+    "eventTypeId": 1,
+    "competitionId": 81,
+    "countryCode": "IT",
+    "openDate": "2026-12-06T19:45:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   }
+  },
+  "markets": {
+   "734.199125547": {
+    "marketId": "734.199125547",
+    "eventTypeId": 1,
+    "competitionId": 81,
+    "eventId": 36352761,
+    "exchangeMarketId": "1.265948924",
+    "marketName": "Moneyline (3-way)",
+    "marketTime": "2026-12-06T19:45:00.000Z",
+    "marketType": "WIN-DRAW-WIN",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 3,
+    "numberOfActiveRunners": 3,
+    "numberOfWinners": 1,
+    "sortPriority": -9999,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 127991,
+      "handicap": 0,
+      "runnerName": "AC Milan",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/soccer/italian_serie_a/milan.png",
+      "nameAbbr": "Milan",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -550,
+        "americanOddsInt": -550
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.181818181818182
+        },
+        "fractionalOdds": {
+         "numerator": 10,
+         "denominator": 55
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 58805,
+      "handicap": 0,
+      "runnerName": "Draw",
+      "sortPriority": 2,
+      "result": {
+       "type": "DRAW"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 600,
+        "americanOddsInt": 600
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 7
+        },
+        "fractionalOdds": {
+         "numerator": 60,
+         "denominator": 10
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 191607,
+      "handicap": 0,
+      "runnerName": "Parma",
+      "sortPriority": 3,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/soccer/italian_serie_a/parma.png",
+      "nameAbbr": "Parma",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 1000,
+        "americanOddsInt": 1000
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 11
+        },
+        "fractionalOdds": {
+         "numerator": 10,
+         "denominator": 1
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": false,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.198954589": {
+    "marketId": "734.198954589",
+    "eventTypeId": 1,
+    "competitionId": 10932509,
+    "eventId": 36348361,
+    "exchangeMarketId": "1.265892446",
+    "marketName": "Moneyline (3-way)",
+    "marketTime": "2026-12-03T20:00:00.000Z",
+    "marketType": "WIN-DRAW-WIN",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 3,
+    "numberOfActiveRunners": 3,
+    "numberOfWinners": 1,
+    "sortPriority": -9999,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 48224,
+      "handicap": 0,
+      "runnerName": "Tottenham",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/soccer/epl/tottenham.png",
+      "nameAbbr": "Tottenham",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -130,
+        "americanOddsInt": -130
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.769230769230769
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 130
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 58805,
+      "handicap": 0,
+      "runnerName": "Draw",
+      "sortPriority": 2,
+      "result": {
+       "type": "DRAW"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 270,
+        "americanOddsInt": 270
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 3.7
+        },
+        "fractionalOdds": {
+         "numerator": 27,
+         "denominator": 10
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 56764,
+      "handicap": 0,
+      "runnerName": "Fulham",
+      "sortPriority": 3,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "logo": "https://assets.sportsbook.fanduel.com/images/team/soccer/epl/fulham.png",
+      "nameAbbr": "Fulham",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 370,
+        "americanOddsInt": 370
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 4.7
+        },
+        "fractionalOdds": {
+         "numerator": 37,
+         "denominator": 10
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   }
+  }
+ }
+}

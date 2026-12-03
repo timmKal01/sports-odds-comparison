@@ -1,0 +1,1890 @@
+{
+ "attachments": {
+  "competitions": {
+   "10581356": {
+    "name": "UFC Matches",
+    "competitionId": 10581356,
+    "eventTypeId": 26420387,
+    "eventId": 28072357
+   }
+  },
+  "events": {
+   "36214202": {
+    "eventId": 36214202,
+    "name": "Charles Oliveira v Diego Lopes",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2026-12-13T04:30:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36214203": {
+    "eventId": 36214203,
+    "name": "Sergei Pavlovich v Alex Pereira",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2026-12-13T04:00:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36246594": {
+    "eventId": 36246594,
+    "name": "Carlos Prates v Michael Morales",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2027-01-30T03:45:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36246595": {
+    "eventId": 36246595,
+    "name": "Joshua Van v Manel Kape",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2027-01-30T04:30:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36324095": {
+    "eventId": 36324095,
+    "name": "Israel Adesanya v Shara Magomedov",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2026-12-05T21:00:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36324096": {
+    "eventId": 36324096,
+    "name": "Quillan Salkilld v Benoit Saint Denis",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2027-02-07T00:15:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36324097": {
+    "eventId": 36324097,
+    "name": "Ian Machado Garry v Yaroslav Amosov",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2026-12-05T20:15:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36324098": {
+    "eventId": 36324098,
+    "name": "Bogdan Guskov v Robert Whittaker",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2027-02-06T23:45:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36354424": {
+    "eventId": 36354424,
+    "name": "Levan Chokheli v Islam Dulatov",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2026-12-05T19:15:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36354425": {
+    "eventId": 36354425,
+    "name": "Magomed Tuchalov v Ion Cutelaba",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2026-12-05T18:15:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36354426": {
+    "eventId": 36354426,
+    "name": "Bruno Silva v Jafel Filho",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2026-12-05T17:20:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36354427": {
+    "eventId": 36354427,
+    "name": "Uran Satybaldiev v Ivan Gnizditskiy",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2026-12-05T17:00:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36354428": {
+    "eventId": 36354428,
+    "name": "Marco Tulio v Junyong Park",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2026-12-05T16:40:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36354429": {
+    "eventId": 36354429,
+    "name": "Pavel Andrusca v Mehemmedeli Osmanli",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2026-12-05T16:15:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36354430": {
+    "eventId": 36354430,
+    "name": "Modestino Rodrigues v Matthieu Duclos",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2026-12-05T15:55:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36354431": {
+    "eventId": 36354431,
+    "name": "Abdul Hussein v Hecher Sosa",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2026-12-05T15:30:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36354433": {
+    "eventId": 36354433,
+    "name": "Mairon Santos v Akbar Abdullaev",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2026-12-05T18:45:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36359254": {
+    "eventId": 36359254,
+    "name": "Luke Riley v Gabriel Santos",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2026-12-05T17:40:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36359255": {
+    "eventId": 36359255,
+    "name": "Mateusz Rebecki v Elves Brener",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2026-12-05T15:05:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   },
+   "36388968": {
+    "eventId": 36388968,
+    "name": "Anvarbek Daniyalbekov v Robert Bryczek",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "countryCode": "GB",
+    "openDate": "2026-12-05T15:05:00.000Z",
+    "videoAvailable": false,
+    "statsAvailable": false
+   }
+  },
+  "markets": {
+   "734.192631000": {
+    "marketId": "734.192631000",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36214203,
+    "marketName": "Moneyline",
+    "marketTime": "2026-12-13T04:00:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 21722486,
+      "handicap": 0,
+      "runnerName": "Sergei Pavlovich",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -205,
+        "americanOddsInt": -205
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.48780487804878
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 205
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 15473795,
+      "handicap": 0,
+      "runnerName": "Alex Pereira",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 158,
+        "americanOddsInt": 158
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.58
+        },
+        "fractionalOdds": {
+         "numerator": 158,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.199204448": {
+    "marketId": "734.199204448",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36354428,
+    "exchangeMarketId": "1.266237309",
+    "marketName": "Moneyline",
+    "marketTime": "2026-12-05T15:30:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 59920268,
+      "handicap": 0,
+      "runnerName": "Marco Tulio",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -184,
+        "americanOddsInt": -184
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.543478260869565
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 184
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 71293282,
+      "handicap": 0,
+      "runnerName": "Junyong Park",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 142,
+        "americanOddsInt": 142
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.42
+        },
+        "fractionalOdds": {
+         "numerator": 142,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.199204624": {
+    "marketId": "734.199204624",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36354433,
+    "exchangeMarketId": "1.266237288",
+    "marketName": "Moneyline",
+    "marketTime": "2026-12-05T18:45:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 72963514,
+      "handicap": 0,
+      "runnerName": "Mairon Santos",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 255,
+        "americanOddsInt": 255
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 3.55
+        },
+        "fractionalOdds": {
+         "numerator": 255,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 53962491,
+      "handicap": 0,
+      "runnerName": "Akbar Abdullaev",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -350,
+        "americanOddsInt": -350
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.285714285714286
+        },
+        "fractionalOdds": {
+         "numerator": 10,
+         "denominator": 35
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.199204447": {
+    "marketId": "734.199204447",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36354427,
+    "exchangeMarketId": "1.266237305",
+    "marketName": "Moneyline",
+    "marketTime": "2026-12-05T17:40:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 82168450,
+      "handicap": 0,
+      "runnerName": "Uran Satybaldiev",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -150,
+        "americanOddsInt": -150
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.666666666666667
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 150
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 105479851,
+      "handicap": 0,
+      "runnerName": "Ivan Gnizditskiy",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 118,
+        "americanOddsInt": 118
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.18
+        },
+        "fractionalOdds": {
+         "numerator": 118,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.199380414": {
+    "marketId": "734.199380414",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36359254,
+    "exchangeMarketId": "1.266237296",
+    "marketName": "Moneyline",
+    "marketTime": "2026-12-05T19:45:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 91218977,
+      "handicap": 0,
+      "runnerName": "Luke Riley",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -132,
+        "americanOddsInt": -132
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.757575757575758
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 132
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 53687179,
+      "handicap": 0,
+      "runnerName": "Gabriel Santos",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 104,
+        "americanOddsInt": 104
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.04
+        },
+        "fractionalOdds": {
+         "numerator": 104,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.197810930": {
+    "marketId": "734.197810930",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36324096,
+    "marketName": "Moneyline",
+    "marketTime": "2027-02-07T00:15:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 73305651,
+      "handicap": 0,
+      "runnerName": "Quillan Salkilld",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -280,
+        "americanOddsInt": -280
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.357142857142857
+        },
+        "fractionalOdds": {
+         "numerator": 10,
+         "denominator": 28
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 64738169,
+      "handicap": 0,
+      "runnerName": "Benoit Saint Denis",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 210,
+        "americanOddsInt": 210
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 3.1
+        },
+        "fractionalOdds": {
+         "numerator": 210,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.199204446": {
+    "marketId": "734.199204446",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36354426,
+    "exchangeMarketId": "1.266237300",
+    "marketName": "Moneyline",
+    "marketTime": "2026-12-05T16:15:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 24526253,
+      "handicap": 0,
+      "runnerName": "Bruno Silva",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 118,
+        "americanOddsInt": 118
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.18
+        },
+        "fractionalOdds": {
+         "numerator": 118,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 48636990,
+      "handicap": 0,
+      "runnerName": "Jafel Filho",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -150,
+        "americanOddsInt": -150
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.666666666666667
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 150
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.197810931": {
+    "marketId": "734.197810931",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36324097,
+    "exchangeMarketId": "1.265903344",
+    "marketName": "Moneyline",
+    "marketTime": "2026-12-05T20:15:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 55457237,
+      "handicap": 0,
+      "runnerName": "Ian Machado Garry",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -178,
+        "americanOddsInt": -178
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.561797752808989
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 178
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 22827110,
+      "handicap": 0,
+      "runnerName": "Yaroslav Amosov",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 138,
+        "americanOddsInt": 138
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.38
+        },
+        "fractionalOdds": {
+         "numerator": 138,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.199204467": {
+    "marketId": "734.199204467",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36354429,
+    "exchangeMarketId": "1.266237313",
+    "marketName": "Moneyline",
+    "marketTime": "2026-12-05T15:55:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 102380177,
+      "handicap": 0,
+      "runnerName": "Pavel Andrusca",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -140,
+        "americanOddsInt": -140
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.714285714285714
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 140
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 103027671,
+      "handicap": 0,
+      "runnerName": "Mehemmedeli Osmanli",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 110,
+        "americanOddsInt": 110
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.1
+        },
+        "fractionalOdds": {
+         "numerator": 110,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.197810932": {
+    "marketId": "734.197810932",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36324098,
+    "marketName": "Moneyline",
+    "marketTime": "2027-02-06T23:45:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 59918920,
+      "handicap": 0,
+      "runnerName": "Bogdan Guskov",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 118,
+        "americanOddsInt": 118
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.18
+        },
+        "fractionalOdds": {
+         "numerator": 118,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 6906725,
+      "handicap": 0,
+      "runnerName": "Robert Whittaker",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -150,
+        "americanOddsInt": -150
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.666666666666667
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 150
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.199204444": {
+    "marketId": "734.199204444",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36354425,
+    "exchangeMarketId": "1.266237292",
+    "marketName": "Moneyline",
+    "marketTime": "2026-12-05T18:15:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 100761211,
+      "handicap": 0,
+      "runnerName": "Magomed Tuchalov",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -200,
+        "americanOddsInt": -200
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.5
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 200
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 11274019,
+      "handicap": 0,
+      "runnerName": "Ion Cutelaba",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 154,
+        "americanOddsInt": 154
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.54
+        },
+        "fractionalOdds": {
+         "numerator": 154,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.199204430": {
+    "marketId": "734.199204430",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36354424,
+    "exchangeMarketId": "1.266237280",
+    "marketName": "Moneyline",
+    "marketTime": "2026-12-05T19:15:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 41876365,
+      "handicap": 0,
+      "runnerName": "Levan Chokheli",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 138,
+        "americanOddsInt": 138
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.38
+        },
+        "fractionalOdds": {
+         "numerator": 138,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 74754981,
+      "handicap": 0,
+      "runnerName": "Islam Dulatov",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -178,
+        "americanOddsInt": -178
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.561797752808989
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 178
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.199380415": {
+    "marketId": "734.199380415",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36359255,
+    "exchangeMarketId": "1.266237391",
+    "marketName": "Moneyline",
+    "marketTime": "2026-12-05T17:00:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 48009781,
+      "handicap": 0,
+      "runnerName": "Mateusz Rebecki",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -138,
+        "americanOddsInt": -138
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.72463768115942
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 138
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 52384855,
+      "handicap": 0,
+      "runnerName": "Elves Brener",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 108,
+        "americanOddsInt": 108
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.08
+        },
+        "fractionalOdds": {
+         "numerator": 108,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.199204482": {
+    "marketId": "734.199204482",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36354431,
+    "exchangeMarketId": "1.266237327",
+    "marketName": "Moneyline",
+    "marketTime": "2026-12-05T17:20:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 100761280,
+      "handicap": 0,
+      "runnerName": "Abdul Hussein",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -196,
+        "americanOddsInt": -196
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.510204081632653
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 196
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 88584359,
+      "handicap": 0,
+      "runnerName": "Hecher Sosa",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 152,
+        "americanOddsInt": 152
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.52
+        },
+        "fractionalOdds": {
+         "numerator": 152,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.194209234": {
+    "marketId": "734.194209234",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36246594,
+    "marketName": "Moneyline",
+    "marketTime": "2027-01-30T03:45:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 59920271,
+      "handicap": 0,
+      "runnerName": "Carlos Prates",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -184,
+        "americanOddsInt": -184
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.543478260869565
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 184
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 41006696,
+      "handicap": 0,
+      "runnerName": "Michael Morales",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 142,
+        "americanOddsInt": 142
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.42
+        },
+        "fractionalOdds": {
+         "numerator": 142,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.199204481": {
+    "marketId": "734.199204481",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36354430,
+    "exchangeMarketId": "1.266237317",
+    "marketName": "Moneyline",
+    "marketTime": "2026-12-05T16:40:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 102282961,
+      "handicap": 0,
+      "runnerName": "Modestino Rodrigues",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 118,
+        "americanOddsInt": 118
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.18
+        },
+        "fractionalOdds": {
+         "numerator": 118,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 73068452,
+      "handicap": 0,
+      "runnerName": "Matthieu Duclos",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -150,
+        "americanOddsInt": -150
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.666666666666667
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 150
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.194209233": {
+    "marketId": "734.194209233",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36246595,
+    "marketName": "Moneyline",
+    "marketTime": "2027-01-30T04:30:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 57310990,
+      "handicap": 0,
+      "runnerName": "Joshua Van",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -138,
+        "americanOddsInt": -138
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.72463768115942
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 138
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 33055766,
+      "handicap": 0,
+      "runnerName": "Manel Kape",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 108,
+        "americanOddsInt": 108
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.08
+        },
+        "fractionalOdds": {
+         "numerator": 108,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.192630988": {
+    "marketId": "734.192630988",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36214202,
+    "exchangeMarketId": "1.265618459",
+    "marketName": "Moneyline",
+    "marketTime": "2026-12-13T04:30:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 4867822,
+      "handicap": 0,
+      "runnerName": "Charles Oliveira",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -162,
+        "americanOddsInt": -162
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.617283950617284
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 162
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 40743455,
+      "handicap": 0,
+      "runnerName": "Diego Lopes",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 126,
+        "americanOddsInt": 126
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.26
+        },
+        "fractionalOdds": {
+         "numerator": 126,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.200590752": {
+    "marketId": "734.200590752",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36388968,
+    "marketName": "Moneyline",
+    "marketTime": "2026-12-05T15:05:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 105760492,
+      "handicap": 0,
+      "runnerName": "Anvarbek Daniyalbekov",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -245,
+        "americanOddsInt": -245
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.408163265306122
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 245
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 64754686,
+      "handicap": 0,
+      "runnerName": "Robert Bryczek",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 186,
+        "americanOddsInt": 186
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.86
+        },
+        "fractionalOdds": {
+         "numerator": 186,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   },
+   "734.197810929": {
+    "marketId": "734.197810929",
+    "eventTypeId": 26420387,
+    "competitionId": 10581356,
+    "eventId": 36324095,
+    "exchangeMarketId": "1.265618457",
+    "marketName": "Moneyline",
+    "marketTime": "2026-12-05T21:00:00.000Z",
+    "marketType": "MATCH_BETTING",
+    "bspMarket": false,
+    "sgmMarket": true,
+    "inPlay": false,
+    "numberOfRunners": 2,
+    "numberOfActiveRunners": 2,
+    "numberOfWinners": 1,
+    "sortPriority": 10,
+    "bettingType": "ODDS",
+    "marketStatus": "OPEN",
+    "marketLevels": [
+     "AVB_EVENT"
+    ],
+    "runners": [
+     {
+      "selectionId": 17102383,
+      "handicap": 0,
+      "runnerName": "Israel Adesanya",
+      "sortPriority": 1,
+      "result": {
+       "type": "HOME"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": -166,
+        "americanOddsInt": -166
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 1.602409638554217
+        },
+        "fractionalOdds": {
+         "numerator": 100,
+         "denominator": 166
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     },
+     {
+      "selectionId": 61543335,
+      "handicap": 0,
+      "runnerName": "Shara Magomedov",
+      "sortPriority": 2,
+      "result": {
+       "type": "AWAY"
+      },
+      "runnerStatus": "ACTIVE",
+      "winRunnerOdds": {
+       "americanDisplayOdds": {
+        "americanOdds": 130,
+        "americanOddsInt": 130
+       },
+       "trueOdds": {
+        "decimalOdds": {
+         "decimalOdds": 2.3
+        },
+        "fractionalOdds": {
+         "numerator": 130,
+         "denominator": 100
+        }
+       }
+      },
+      "previousWinRunnerOdds": []
+     }
+    ],
+    "canTurnInPlay": true,
+    "isSuperSubEnabled": false,
+    "isBetProtectEligible": false,
+    "shouldDisplayStatsInRunner": true,
+    "eachwayAvailable": false,
+    "legTypes": [
+     "SIMPLE_SELECTION"
+    ]
+   }
+  }
+ }
+}

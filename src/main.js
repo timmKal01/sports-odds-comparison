@@ -1,8 +1,10 @@
 import { Actor, log } from 'apify';
-import { LEAGUES } from './leagues.js';
+import { ProxyAgent } from 'undici';
+import { BOOKS, LEAGUES } from './leagues.js';
 import { BlockedError } from './http.js';
 import { fetchPinnacle } from './books/pinnacle.js';
 import { fetchBovada } from './books/bovada.js';
+import { fetchFanDuel } from './books/fanduel.js';
 import { matchEvents } from './match.js';
 import { lineRows, summaryRows } from './normalize.js';
 import { diffAgainstLastRun } from './monitor.js';
@@ -43,7 +45,7 @@ const leagues = (leaguesInput?.length ? leaguesInput : ['nfl', 'nba', 'epl']).fi
     log.warning(`Unknown league "${l}", skipping. Valid: ${Object.keys(LEAGUES).join(', ')}`);
     return false;
 });
-const books = new Set((booksInput?.length ? booksInput : ['pinnacle', 'bovada']).map((b) => b.toLowerCase()));
+const books = new Set((booksInput?.length ? booksInput : BOOKS).map((b) => b.toLowerCase()));
 const markets = new Set((marketsInput?.length ? marketsInput : ['moneyline', 'spread', 'total']).map((m) => m.toLowerCase()));
 const fromDay = parseDay(dateFrom);
 const toDay = parseDay(dateTo);
@@ -56,14 +58,31 @@ const toMs = toDay ? Date.parse(`${toDay}T23:59:59Z`) : Infinity;
 // Troubleshooting: keep the books' raw responses in this run's key-value store.
 const saveRaw = saveRawResponses ? (key, value) => Actor.setValue(key, value) : null;
 
-// Pinnacle calls run in parallel; Bovada calls queue behind its own rate limiter in http.js.
+// FanDuel only answers visitors in the US, so its requests go through Apify's US datacenter proxy
+// (the same honest User-Agent, nothing disguised). Without the proxy it's tried directly.
+let fanduelDispatcher;
+if (books.has('fanduel')) {
+    try {
+        const proxyConfiguration = await Actor.createProxyConfiguration({ countryCode: 'US' });
+        const proxyUrl = await proxyConfiguration?.newUrl();
+        if (proxyUrl) fanduelDispatcher = new ProxyAgent(proxyUrl);
+    } catch (err) {
+        log.warning(`Apify's US proxy isn't available (${err.message}); trying FanDuel directly, which only works from the US.`);
+    }
+}
+
+// Pinnacle and FanDuel calls run in parallel; Bovada calls queue behind its own rate limiter in http.js.
 const jobs = [];
 for (const key of leagues) {
     const lg = LEAGUES[key];
     if (books.has('pinnacle') && lg.pinnacle) jobs.push({ book: 'pinnacle', key, run: () => fetchPinnacle(key, lg.pinnacle) });
+    if (books.has('fanduel')) {
+        if (lg.fanduel) jobs.push({ book: 'fanduel', key, run: () => fetchFanDuel(key, lg.fanduel, { dispatcher: fanduelDispatcher }) });
+        else log.info(`${lg.name} isn't available from FanDuel in this actor yet.`);
+    }
     if (books.has('bovada')) {
         if (lg.bovada) jobs.push({ book: 'bovada', key, run: () => fetchBovada(key, lg.bovada, { saveRaw }) });
-        else log.info(`${lg.name} isn't available from Bovada in this actor yet; using Pinnacle only.`);
+        else log.info(`${lg.name} isn't available from Bovada in this actor yet; using the other books.`);
     }
 }
 

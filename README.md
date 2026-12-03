@@ -1,10 +1,10 @@
-# Sports Betting Odds: Pinnacle & Bovada + Arbitrage
+# Sports Betting Odds: Pinnacle, FanDuel & Bovada + Arbitrage
 
-Compare pre-game betting odds across **Pinnacle** and **Bovada** in one run. For every upcoming game you get each book's moneyline, spread and total, the best available price per outcome, no-vig fair odds, and an arbitrage flag. Monitor mode tracks line movement between runs.
+Compare pre-game betting odds across **Pinnacle**, **FanDuel** and **Bovada** in one run. For every upcoming game you get each book's moneyline, spread and total, the best available price per outcome, no-vig fair odds, and an arbitrage flag. Monitor mode tracks line movement between runs.
 
-Covers the NFL, NCAA football, NBA, WNBA, NCAA basketball, MLB, NHL, English Premier League and Serie A on both books. La Liga, Bundesliga, MLS, the Champions League and UFC currently come from Pinnacle only.
+Covers the NFL, NCAA football, NBA, WNBA, NCAA basketball, MLB, NHL, English Premier League and Serie A on all three books. La Liga, Bundesliga, MLS, the Champions League and UFC come from Pinnacle and FanDuel. FanDuel's soccer and UFC odds are moneyline only, and FanDuel's prices are its New Jersey ones.
 
-It reads the books' public odds feeds over plain HTTP. No login, no browser, no proxies, and a run takes seconds.
+It reads the books' public odds feeds over plain HTTP. No login and no browser, and a run takes seconds. FanDuel only answers visitors in the US, so its requests go through Apify's US datacenter proxy; nothing is disguised.
 
 ## What you get
 
@@ -78,7 +78,7 @@ Spreads and totals are only compared when the books offer the **same line**: -2.
 | Field | What it does |
 |---|---|
 | `leagues` | Any of `nfl`, `ncaaf`, `nba`, `wnba`, `ncaab`, `mlb`, `nhl`, `epl`, `serie-a`, `la-liga`, `bundesliga`, `mls`, `ucl`, `ufc`. Default `nfl`, `nba`, `epl`. |
-| `books` | `pinnacle`, `bovada`, or both (default). |
+| `books` | Any of `pinnacle`, `fanduel` and `bovada` (default: all three). |
 | `markets` | `moneyline`, `spread`, `total`. All by default. Full-game main lines only. |
 | `dateFrom`, `dateTo` | Optional UTC dates, `YYYY-MM-DD`. |
 | `oddsFormat` | `both` (default), `american` or `decimal`. Implied probability is always included. |
@@ -130,10 +130,10 @@ Charged **per game returned**, not per row. A game costs the same whether you as
 - **Arbitrage is rare and brief.** Most runs find none, and one that exists may close within minutes. Books also limit stakes and can void mispriced bets, so treat the flag as a lead to check, not a guaranteed profit.
 - **Unmatched games.** A game is merged across books only when both team names and the start time agree. If the books spell a team differently in a way the matcher can't be sure of, the game appears once per book rather than risk pairing prices from different games.
 - **Not priced yet.** Games a book lists without odds come back as a row with `oddsStatus: "not_priced_yet"` rather than disappearing.
-- **When a book is unavailable.** The actor identifies itself honestly and spaces its requests. If a book rate-limits or refuses it, that book is skipped for the run with a note in the log, and the other book's odds are still returned. If no book returns data at all, the actor waits 20 seconds and tries once more; if that fails too, the run returns one free row with `rowType: "error"` saying what went wrong, instead of failing. Dates that aren't valid get the same free error row, and full timestamps such as `2026-12-02T00:00:00Z` are read as their date. It does not use proxies or disguise itself to get around a refusal.
-- **Bovada doesn't always serve every league.** When tested from Apify's servers, Bovada returned NBA, NHL and Premier League odds but declined NFL, MLB and NCAA football. Those leagues then come from Pinnacle only, and the log says so. Coverage can change either way.
+- **When a book is unavailable.** The actor identifies itself honestly and spaces its requests. DraftKings isn't included because it refuses automated requests, even from the US. If a book rate-limits or refuses it, that book is skipped for the run with a note in the log, and the other books' odds are still returned. If no book returns data at all, the actor waits 20 seconds and tries once more; if that fails too, the run returns one free row with `rowType: "error"` saying what went wrong, instead of failing. Dates that aren't valid get the same free error row, and full timestamps such as `2026-12-02T00:00:00Z` are read as their date. It does not use proxies or disguise itself to get around a refusal.
+- **Bovada doesn't always serve every league.** When tested from Apify's servers, Bovada returned NBA, NHL and Premier League odds but declined NFL, MLB and NCAA football. Those leagues then come from Pinnacle and FanDuel, and the log says so. Coverage can change either way.
 - **Feeds can change.** These are the books' public web feeds, not documented APIs, so a book can change or restrict them at any time.
 
 ## Disclaimer
 
-This actor is unofficial and is not affiliated with, endorsed by, or connected to Pinnacle, Bovada, or any sportsbook. Odds are provided for information and research, and can change at any moment; always confirm a price with the book before acting on it. Betting laws vary by country and state, and some of these books do not accept customers in every location. You are responsible for complying with the laws where you live and with each book's own terms.
+This actor is unofficial and is not affiliated with, endorsed by, or connected to Pinnacle, FanDuel, Bovada, or any sportsbook. Odds are provided for information and research, and can change at any moment; always confirm a price with the book before acting on it. Betting laws vary by country and state, and some of these books do not accept customers in every location. You are responsible for complying with the laws where you live and with each book's own terms.
